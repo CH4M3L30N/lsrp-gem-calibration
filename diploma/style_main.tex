@@ -1,0 +1,173 @@
+%%% Макет страницы %%%
+% Выставляем значения полей (ГОСТ 7.0.11-2011, 5.3.7)
+\geometry{a4paper,top=2.0cm,bottom=3.0cm,left=2.6cm,right=1.5cm,footskip=4mm}%,showframe}
+
+%%% Кодировки и шрифты %%%
+\ifxetex
+  \setmainlanguage{russian}
+  \setotherlanguage{english}
+  \defaultfontfeatures{Ligatures=TeX,Mapping=tex-text}
+  \setmainfont{Times New Roman}
+\else
+  \renewcommand{\rmdefault}{ftm}    % Times New Roman
+\fi
+
+\renewcommand{\ttdefault}{pcr}  % обычный Courier для \texttt, \verb и прочих, исправляет увеличенный шрифт от cyrtimes
+
+%%% Интервалы %%%
+%\linespread{1.0}
+\linespread{1.412}                    % Полуторный интвервал (ГОСТ Р 7.0.11-2011, 5.3.6)
+
+%%% Выравнивание и переносы %%%
+\sloppy                             % Избавляемся от переполнений
+\clubpenalty=10000                  % Запрещаем разрыв страницы после первой строки абзаца
+\widowpenalty=10000                 % Запрещаем разрыв страницы после последней строки абзаца
+\exhyphenpenalty=10000
+
+%%% Библиография %%%
+\bibliographystyle{utf8gost71u}     % Оформляем библиографию по ГОСТ 7.1 (ГОСТ Р 7.0.11-2011, 5.6.7)
+\makeatletter
+\renewcommand{\@biblabel}[1]{#1.}   % Заменяем библиографию с квадратных скобок на точку
+\makeatother
+
+%%% Изображения %%%
+%\graphicspath{{figures/}}            % Пути к изображениям
+
+\DeclareCaptionFormat{custom}
+{%
+    {\small #1#2 #3}
+}
+\captionsetup[figure]{format=custom,labelsep=period,belowskip=0pt,aboveskip=12pt}
+\captionsetup[table]{format=custom,labelsep=period,belowskip=12pt,aboveskip=4pt}
+
+%\renewcommand{\abovecaptionskip}{4pt}
+%\renewcommand{\belowcaptionskip}{4pt}
+\renewcommand{\intextsep}{0pt} % space left on top and bottom of an in-text float (12.0pt plus 2.0pt minus 2.0pt).
+\renewcommand{\textfloatsep}{4pt} % plus 2.0pt minus 4.0pt} % space between last top float or first bottom float and the text (20.0pt plus 2.0pt minus 4.0pt).
+%\renewcommand{\floatsep}{12.0pt plus 2.0pt minus 2.0pt}      % space left between floats (12.0pt plus 2.0pt minus 2.0pt).
+
+
+%\renewcommand{\figurename}{Рисунок}
+
+%%% Шаблон %%%
+\newcommand{\todo}[1]{\textcolor{red}{#1}}
+
+%%% Списки %%%
+% Используем дефис для ненумерованных списков (ГОСТ 2.105-95, 4.1.7)
+\renewcommand{\labelitemi}{\normalfont\bfseries{--}} 
+
+%%% Колонтитулы %%%
+\pagestyle{fancy}                   % Меняем стиль оформления страниц
+\fancyhf{}                          % Очищаем текущие значения
+\rfoot{\thepage}                    % Печатаем номер страницы справа на нижнем поле
+\renewcommand{\headrule}{}  % Убираем разделительную линию
+
+
+\parindent=0.5cm                      % Абзацный отступ ~2 знака
+
+\makeatletter
+% разделы
+\renewcommand{\section}{\@startsection{section}{1}{0pt}%
+                                {-1.0ex plus -1ex minus -.2ex}% отступ перед
+                                {1.0ex plus .2ex}% отступ после
+{\hyphenpenalty=10000\normalfont\bfseries}} % полужирный шрифт обычного размера,
+                                            % без центрирования,
+                                            % переносы запрещены
+
+% подразделы
+\renewcommand{\subsection}{\@startsection{subsection}{2}{0pt}%
+                                {-1.0ex plus -1ex minus -.2ex}%
+                                {1.0ex plus .1ex}%
+{\hyphenpenalty=10000\normalfont\bfseries}}
+
+% подподразделы
+\renewcommand{\subsubsection}{\@startsection{subsubsection}{3}{0pt}%
+                                {-1.0ex plus -1ex minus -.2ex}%
+                                {1.0ex plus .1ex}%
+{\hyphenpenalty=10000\normalfont\it}}
+
+
+\def\@seccntformat#1{\csname the#1\endcsname. } % точка после номера раздела
+
+%\def\@biblabel#1{#1.} % формат номеров в списке литературы
+
+
+% одинокие рисунки на страницах помещаются вверху
+\setlength{\@fptop}{0pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+
+\renewcommand{\@pnumwidth}{1ex}
+%\@dotsep=4pt
+
+\makeatother
+
+%\renewcommand\cftdotsep{\cftdot}
+
+% интервалы
+\renewcommand{\cftdotsep}{\cftdot}
+%sections
+\setlength{\cftbeforesecskip}{0pt}
+\setlength{\cftsecnumwidth}{2.5ex}
+\renewcommand{\cftsecpresnum}{\normalfont}
+\renewcommand{\cftsecaftersnum}{.}
+\renewcommand{\cftsecaftersnumb}{\normalfont}
+\renewcommand{\cftsecdotsep}{\cftdot}
+\renewcommand{\cftsecleader}{\normalfont\cftdotfill{\cftsecdotsep}}
+
+%subsections
+\setlength{\cftsubsecnumwidth}{4.5ex}
+\renewcommand{\cftsubsecaftersnum}{.}
+\renewcommand{\cftsubsecdotsep}{\cftdot}
+\renewcommand{\cftsecpagefont}{\normalfont}
+%\renewcommand{\cftsecdot}{.}
+
+\setlength{\cftsubsubsecnumwidth}{6ex}
+\renewcommand{\cftsubsubsecaftersnum}{.}
+
+%\renewcommand\contentsname{Оглавление}
+\makeatletter
+%\renewcommand{\tableofcontents}{\section*{\contentsname}\@starttoc{toc}}
+
+%\renewcommand*{\l@section}{\@dottedtocline{1}{0ex}{2.0ex}} % Для глав
+%\renewcommand{\l@subsection}{\@dottedtocline{2}{4.0ex}{4.0ex}} % Для разделов
+%\renewcommand*{\l@subsubsection}{\@dottedtocline{3}{6.0ex}{6.0ex}} % Для подразделов
+%\renewcommand{\@tocrmarg}{1ex plus1fil} %Выравнивание по левому краю, без переносов
+%\renewcommand{\@dotsep}{.2}
+
+\renewcommand{\appendixname}{Приложение}
+
+\renewcommand{\@listI}{
+\leftmargin=5ex
+\labelsep=1ex
+\labelwidth=2ex
+\topsep=0pt
+\parsep=0pt
+\itemsep=0pt
+}
+
+\renewcommand{\@listii}{
+\leftmargin=5ex
+\labelsep=1ex
+\labelwidth=2ex
+\topsep=0pt
+\parsep=0pt
+\itemsep=0pt
+}
+
+\renewcommand{\@listiii}{
+\leftmargin=5ex
+\labelsep=1ex
+\labelwidth=2ex
+\topsep=0pt
+\parsep=0pt
+\itemsep=0pt
+}
+
+\makeatother
+
+\renewcommand\labelenumii{\theenumii.}
+\renewcommand\labelenumiii{\theenumiii.}
+
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.1}
+

@@ -1,0 +1,33 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{Оглавление}{3}{section*.2}%
+\contentsline {section}{\numberline {1}Введение}{5}{section.1}%
+\contentsline {section}{\numberline {2}Выбор метода}{7}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Постановка задачи и модель сигнала}{7}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Обзор рассматриваемых алгоритмов}{7}{subsection.2.2}%
+\contentsline {subsubsection}{\numberline {2.2.1}Итерационный алгоритм на основе слепой деконволюции}{8}{subsubsection.2.2.1}%
+\contentsline {subsubsection}{\numberline {2.2.2}Сингулярное разложение}{9}{subsubsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.3}Сравнение методов и обоснование выбора}{9}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Проверка с помощью симуляции}{10}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Одномерная симуляция}{11}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Проверка качества алгоритма}{11}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Двумерный случай}{12}{subsection.3.3}%
+\contentsline {section}{\numberline {4}Проверка на экспериментальных данных}{13}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Проблемы базового алгоритма}{13}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Переход к Тихоновской регуляризации}{14}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Теоретический аппарат получения чистых значений \(\epsilon \)}{15}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Неоднозначность разделения \(\epsilon \cdot V\)}{15}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Аналитические решения для \(\epsilon \), \(A_t\) и \(b\)}{15}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Параметризация профиля пучка \(V\)}{16}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Робастные веса и насыщение}{17}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}Подавление крупномасштабных структур}{18}{subsection.5.5}%
+\contentsline {subsection}{\numberline {5.6}Обработка <<мёртвых>> пикселей}{19}{subsection.5.6}%
+\contentsline {section}{\numberline {6}Итоговый алгоритм и программная реализация}{20}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Структура алгоритма}{20}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Режимы работы и настройки по умолчанию}{21}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Алгоритм сбора данных и программная реализация}{23}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Программная реализация}{23}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Настройка параметров и логика сканирования}{25}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Формат данных}{26}{subsection.7.3}%
+\contentsline {section}{\numberline {8}Экспериментальные результаты}{26}{section.8}%
+\contentsline {section}{\numberline {9}Заключение}{26}{section.9}%
+\contentsline {section}{\numberline {10}{\cyrillictext \CYRS \cyrp \cyri \cyrs \cyro \cyrk \ \cyrl \cyri \cyrt \cyre \cyrr \cyra \cyrt \cyru \cyrr \cyrery }}{27}{section.10}%

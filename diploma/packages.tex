@@ -1,0 +1,57 @@
+%%% Проверка используемого TeX-движка %%%
+\usepackage{ifxetex}
+
+
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+\usepackage{booktabs}
+\usepackage{geometry}                               % Для последующего задания полей
+\usepackage{amsthm,amsfonts,amsmath,amssymb,amscd}  % Математические дополнения от AMS
+
+%%% Кодировки и шрифты %%%
+\ifxetex
+  \usepackage{polyglossia}                          % Поддержка многоязычности
+  \usepackage{fontspec}                             % TrueType-шрифты
+\else
+  \usepackage{cmap}                                 % Улучшенный поиск русских слов в полученном pdf-файле
+  \usepackage[T2A]{fontenc}                         % Поддержка русских букв
+  \usepackage[utf8]{inputenc}                       % Кодировка utf8
+  \usepackage[english,russian]{babel}              % Языки: русский, английский
+%  \usepackage{pscyr}                                % Красивые русские шрифты
+  \usepackage{cyrtimes}                                % Красивые русские шрифты
+\fi
+
+%%% Оформление абзацев %%%
+\usepackage{indentfirst}                            % Красная строка
+
+%%% Цвета %%%
+\usepackage{xcolor}
+\usepackage{colortbl}
+
+\usepackage{multirow,makecell,array}                % Улучшенное форматирование таблиц
+
+%%% Общее форматирование
+\usepackage[singlelinecheck=off]{caption}    % Многострочные подписи
+\usepackage{subcaption}
+%\usepackage{soul}                                   % Поддержка переносоустойчивых подчёркиваний и зачёркиваний
+\usepackage{ulem}
+%%% Библиография %%%
+\usepackage{cite}                                   % Красивые ссылки на литературу
+\usepackage[section,numbib]{tocbibind}
+
+%%% Гиперссылки %%%
+\usepackage[linktocpage=true,plainpages=false,pdfpagelabels=false,hyperfootnotes=false]{hyperref}
+
+%%% Изображения %%%
+\usepackage{graphicx}                               % Подключаем пакет работы с графикой
+%%% Интервалы %%%
+\usepackage{setspace}
+
+%%% Колонтитулы %%%
+\usepackage{fancyhdr}
+
+\usepackage[titles]{tocloft}
+%\usepackage{enumitem}
+
+%\usepackage[tocgraduated]{tocstyle}
+

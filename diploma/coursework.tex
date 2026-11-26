@@ -1,0 +1,37 @@
+\documentclass[a4paper,14pt]{extarticle}
+
+\input{packages}
+\input{style_main}
+\input{work_data}
+
+\begin{document}
+
+\input{title}
+
+\section*{Аннотация}
+% \input{annotation}
+\newpage
+
+{
+\hyphenpenalty=10000
+\renewcommand{\contentsname}{Оглавление}
+\tableofcontents
+}
+\clearpage
+
+% --- ОСНОВНОЙ ТЕКСТ ---
+\input{intro}            % 2. Введение
+\input{epsilon}          % 3. Выбор метода (SVD vs итоговый)
+\input{simulation}       % 4. Проверка с помощью 1D-симуляции + 5. 2D и ошибки
+\input{experimental_check} % 6. Проверка на экспер. данных: старый -> Тихонов
+\input{theory_clean_eps} % 7. Теоретический аппарат чистых эпсилон
+\input{final_algorithm}  % 8. Итоговый алгоритм
+\input{data_collection}  % 9. Алгоритм сбора данных (бывший measurements)
+
+\input{experiment}       % 10. Экспериментальные результаты (пока пусто)
+
+\input{conclusion}       % 11. Заключение
+\input{references}       % Список литературы
+% \input{appendix}       % Приложения
+
+\end{document}

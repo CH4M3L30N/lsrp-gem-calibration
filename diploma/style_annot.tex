@@ -1,0 +1,28 @@
+%%% Макет страницы %%%
+% Выставляем значения полей (ГОСТ 7.0.11-2011, 5.3.7)
+\geometry{a4paper,top=2.0cm,bottom=3.0cm,left=3.0cm,right=1.5cm,footskip=4mm}%,showframe}
+
+%%% Кодировки и шрифты %%%
+\ifxetex
+  \setmainlanguage{russian}
+  \setotherlanguage{english}
+  \defaultfontfeatures{Ligatures=TeX,Mapping=tex-text}
+  \setmainfont{Times New Roman}
+\else
+  \renewcommand{\rmdefault}{ftm}    % Times New Roman
+\fi
+
+\renewcommand{\ttdefault}{pcr}  % обычный Courier для \texttt, \verb и прочих, исправляет увеличенный шрифт от cyrtimes
+
+%%% Интервалы %%%
+\linespread{1.09}
+\pagestyle{empty} 
+
+%%% Выравнивание и переносы %%%
+\sloppy                             % Избавляемся от переполнений
+\clubpenalty=10000                  % Запрещаем разрыв страницы после первой строки абзаца
+\widowpenalty=10000                 % Запрещаем разрыв страницы после последней строки абзаца
+\exhyphenpenalty=10000
+
+\parindent=0.0cm                    % Нулевой абзацный отступ
+
