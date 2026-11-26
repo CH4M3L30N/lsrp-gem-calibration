@@ -1,0 +1,21 @@
+{
+ "groups": 54,
+ "group_size": 10,
+ "flip": "none",
+ "legacy_shift": false,
+ "eps_one": false,
+ "valid": 54,
+ "pads": 621,
+ "chi2ndf_fit": 1.7139033085461761,
+ "rms_r_data": 0.007597847677924059,
+ "rms_r_pred": 0.005002694548746119,
+ "sigma_mean": 0.0013307636524179933,
+ "corr": 0.17603648413197537,
+ "slope": 0.2672973132516218,
+ "slope_err": 0.009247088781231158,
+ "chi2_mean_data": 26975.104564555462,
+ "chi2_mean_minus_pred": 32417.89156266626,
+ "chi2_mean_minus_apred": 26139.541695814612,
+ "chi2n_groups_data": 1.6990735355973272,
+ "chi2n_groups_minus_pred": 1.8620657034575747
+}

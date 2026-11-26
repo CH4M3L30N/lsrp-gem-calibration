@@ -1,0 +1,21 @@
+{
+ "groups": 54,
+ "group_size": 10,
+ "flip": "y",
+ "legacy_shift": false,
+ "eps_one": true,
+ "valid": 54,
+ "pads": 621,
+ "chi2ndf_fit": 1.76720209040196,
+ "rms_r_data": 0.007758408804343334,
+ "rms_r_pred": 0.0,
+ "sigma_mean": 0.001328213802286166,
+ "corr": NaN,
+ "slope": NaN,
+ "slope_err": NaN,
+ "chi2_mean_data": 28130.411406316816,
+ "chi2_mean_minus_pred": 28130.411406316816,
+ "chi2_mean_minus_apred": NaN,
+ "chi2n_groups_data": 1.7552823892392573,
+ "chi2n_groups_minus_pred": 1.7552823892392573
+}
