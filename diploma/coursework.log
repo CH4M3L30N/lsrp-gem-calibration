@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Debian) (preloaded format=pdflatex 2026.10.28)  26 NOV 2026 09:12
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026/Debian) (preloaded format=pdflatex 2026.10.28)  3 DEC 2026 07:47
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1178,7 +1178,7 @@ Package fancyhdr Warning: \footskip is too small (11.38109pt):
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
 [3]
-Overfull \hbox (1.72812pt too wide) detected at line 33
+Overfull \hbox (1.72812pt too wide) detected at line 39
 \T2A/ftm/m/n/14.4 10. 
  []
 
@@ -1226,11 +1226,16 @@ Package fancyhdr Warning: \footskip is too small (11.38109pt):
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
 [8]) (./simulation.tex
-<simulation.png, id=243, 481.8pt x 361.35pt>
+<simulation.png, id=274, 481.8pt x 361.35pt>
 File: simulation.png Graphic file (type png)
 <use simulation.png>
 Package pdftex.def Info: simulation.png  used on input line 6.
 (pdftex.def)             Requested size: 360.63857pt x 270.48802pt.
+
+Underfull \hbox (badness 1264) in paragraph at lines 14--15
+[]\T2A/ftm/m/n/14.4 Ќесколько гаус-со-вых пуч-ков, по-лу-чен-ных раз-мно-же-ни-
+ем оди-ноч-но-го
+ []
 
 
 Package fancyhdr Warning: \footskip is too small (11.38109pt): 
@@ -1238,13 +1243,7 @@ Package fancyhdr Warning: \footskip is too small (11.38109pt):
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
 [9]
-Underfull \hbox (badness 1264) in paragraph at lines 14--15
-[]\T2A/ftm/m/n/14.4 Ќесколько гаус-со-вых пуч-ков, по-лу-чен-ных раз-мно-же-ни-
-ем оди-ноч-но-го
- []
-
-
-Overfull \hbox (14.31589pt too wide) in paragraph at lines 23--37
+Overfull \hbox (16.08823pt too wide) in paragraph at lines 23--37
  [][] 
  []
 
@@ -1254,7 +1253,7 @@ Package fancyhdr Warning: \footskip is too small (11.38109pt):
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
 [10 <./simulation.png>]
-<data.png, id=263, 481.8pt x 361.35pt>
+<data.png, id=293, 481.8pt x 361.35pt>
 File: data.png Graphic file (type png)
 <use data.png>
 Package pdftex.def Info: data.png  used on input line 49.
@@ -1265,36 +1264,45 @@ Package fancyhdr Warning: \footskip is too small (11.38109pt):
 (fancyhdr)                Make it at least 17.0pt, for example:
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
-[11]) (./experimental_check.tex
+[11]
+<sim_2d_epsilon.png, id=300, 1208.26407pt x 538.26094pt>
+File: sim_2d_epsilon.png Graphic file (type png)
+<use sim_2d_epsilon.png>
+Package pdftex.def Info: sim_2d_epsilon.png  used on input line 64.
+(pdftex.def)             Requested size: 432.76334pt x 192.78821pt.
+) (./experimental_check.tex
 
 Package fancyhdr Warning: \footskip is too small (11.38109pt): 
 (fancyhdr)                Make it at least 17.0pt, for example:
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
 [12 <./data.png>]
-<eps_artifacts.png, id=277, 481.8pt x 361.35pt>
+
+Package fancyhdr Warning: \footskip is too small (11.38109pt): 
+(fancyhdr)                Make it at least 17.0pt, for example:
+(fancyhdr)                \setlength{\footskip}{17.0pt}.
+
+[13 <./sim_2d_epsilon.png>]
+
+LaTeX Warning: Reference `fig:eps_center_dip' on page 14 undefined on input lin
+e 11.
+
+<eps_artifacts.png, id=319, 481.8pt x 361.35pt>
 File: eps_artifacts.png Graphic file (type png)
 <use eps_artifacts.png>
 Package pdftex.def Info: eps_artifacts.png  used on input line 18.
 (pdftex.def)             Requested size: 230.80663pt x 173.10417pt.
-<eps_artifacts_pikes.png, id=278, 481.8pt x 361.35pt>
+<eps_artifacts_pikes.png, id=320, 481.8pt x 361.35pt>
 File: eps_artifacts_pikes.png Graphic file (type png)
 <use eps_artifacts_pikes.png>
 Package pdftex.def Info: eps_artifacts_pikes.png  used on input line 25.
 (pdftex.def)             Requested size: 230.80663pt x 173.10417pt.
 
-
 Package fancyhdr Warning: \footskip is too small (11.38109pt): 
 (fancyhdr)                Make it at least 17.0pt, for example:
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
-[13]) (./theory_clean_eps.tex
-
-Package fancyhdr Warning: \footskip is too small (11.38109pt): 
-(fancyhdr)                Make it at least 17.0pt, for example:
-(fancyhdr)                \setlength{\footskip}{17.0pt}.
-
-[14 <./eps_artifacts.png> <./eps_artifacts_pikes.png>]
+[14 <./eps_artifacts.png> <./eps_artifacts_pikes.png>]) (./theory_clean_eps.tex
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 1.
@@ -1316,6 +1324,12 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `\cdot' on input line 4.
 
 
+Package fancyhdr Warning: \footskip is too small (11.38109pt): 
+(fancyhdr)                Make it at least 17.0pt, for example:
+(fancyhdr)                \setlength{\footskip}{17.0pt}.
+
+[15]
+
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 9.
 
@@ -1336,16 +1350,15 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 9.
 
 
-Package fancyhdr Warning: \footskip is too small (11.38109pt): 
-(fancyhdr)                Make it at least 17.0pt, for example:
-(fancyhdr)                \setlength{\footskip}{17.0pt}.
-
-[15]
-
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 27.
 
 
+Package fancyhdr Warning: \footskip is too small (11.38109pt): 
+(fancyhdr)                Make it at least 17.0pt, for example:
+(fancyhdr)                \setlength{\footskip}{17.0pt}.
+
+[16]
 Underfull \hbox (badness 1107) in paragraph at lines 34--35
 []\T2A/ftm/m/n/14.4 ¬ от-ли-чие от \T2A/ftm/b/n/14.4 обыч-но-го (ис-тин-но-го) 
 ‘ойг-та\T2A/ftm/m/n/14.4 , ко-то-рый €в-л€-ет-с€ стро-
@@ -1357,12 +1370,6 @@ Underfull \hbox (badness 1789) in paragraph at lines 34--35
 о-го вы-ра-же-ни€,
  []
 
-
-Package fancyhdr Warning: \footskip is too small (11.38109pt): 
-(fancyhdr)                Make it at least 17.0pt, for example:
-(fancyhdr)                \setlength{\footskip}{17.0pt}.
-
-[16]
 
 Package fancyhdr Warning: \footskip is too small (11.38109pt): 
 (fancyhdr)                Make it at least 17.0pt, for example:
@@ -1409,8 +1416,51 @@ Package fancyhdr Warning: \footskip is too small (11.38109pt):
 (fancyhdr)                Make it at least 17.0pt, for example:
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
-[22]) (./data_collection.tex
-<app.png, id=364, 688.82344pt x 597.73312pt>
+[22]
+
+Package fancyhdr Warning: \footskip is too small (11.38109pt): 
+(fancyhdr)                Make it at least 17.0pt, for example:
+(fancyhdr)                \setlength{\footskip}{17.0pt}.
+
+[23]
+<eps_final_last.png, id=403, 481.8pt x 361.35pt>
+File: eps_final_last.png Graphic file (type png)
+<use eps_final_last.png>
+Package pdftex.def Info: eps_final_last.png  used on input line 67.
+(pdftex.def)             Requested size: 336.59453pt x 252.45255pt.
+<V_dxdy_3d_last.png, id=404, 481.8pt x 361.35pt>
+File: V_dxdy_3d_last.png Graphic file (type png)
+<use V_dxdy_3d_last.png>
+Package pdftex.def Info: V_dxdy_3d_last.png  used on input line 74.
+(pdftex.def)             Requested size: 336.59453pt x 252.45255pt.
+<eps_scale_full.png, id=406, 481.8pt x 361.35pt>
+File: eps_scale_full.png Graphic file (type png)
+<use eps_scale_full.png>
+Package pdftex.def Info: eps_scale_full.png  used on input line 84.
+(pdftex.def)             Requested size: 153.87598pt x 115.40279pt.
+
+Underfull \hbox (badness 10000) in paragraph at lines 85--85
+[]\T2A/ftm/m/n/12 (a)  |ѕол-ный диа-па-зон
+ []
+
+<eps_scale_zoom1.png, id=407, 481.8pt x 361.35pt>
+File: eps_scale_zoom1.png Graphic file (type png)
+<use eps_scale_zoom1.png>
+Package pdftex.def Info: eps_scale_zoom1.png  used on input line 91.
+(pdftex.def)             Requested size: 153.87598pt x 115.40279pt.
+<eps_scale_zoom2.png, id=408, 481.8pt x 361.35pt>
+File: eps_scale_zoom2.png Graphic file (type png)
+<use eps_scale_zoom2.png>
+Package pdftex.def Info: eps_scale_zoom2.png  used on input line 98.
+(pdftex.def)             Requested size: 153.87598pt x 115.40279pt.
+) (./data_collection.tex
+
+Package fancyhdr Warning: \footskip is too small (11.38109pt): 
+(fancyhdr)                Make it at least 17.0pt, for example:
+(fancyhdr)                \setlength{\footskip}{17.0pt}.
+
+[24 <./eps_final_last.png> <./V_dxdy_3d_last.png>]
+<app.png, id=418, 688.82344pt x 597.73312pt>
 File: app.png Graphic file (type png)
 <use app.png>
 Package pdftex.def Info: app.png  used on input line 9.
@@ -1421,19 +1471,13 @@ Package fancyhdr Warning: \footskip is too small (11.38109pt):
 (fancyhdr)                Make it at least 17.0pt, for example:
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
-[23]
+[25 <./eps_scale_full.png> <./eps_scale_zoom1.png> <./eps_scale_zoom2.png>]
 
 Package fancyhdr Warning: \footskip is too small (11.38109pt): 
 (fancyhdr)                Make it at least 17.0pt, for example:
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
-[24 <./app.png>]
-
-Package fancyhdr Warning: \footskip is too small (11.38109pt): 
-(fancyhdr)                Make it at least 17.0pt, for example:
-(fancyhdr)                \setlength{\footskip}{17.0pt}.
-
-[25]
+[26 <./app.png>]
 LaTeX Font Info:    Trying to load font information for T2A+pcr on input line 2
 9.
 LaTeX Font Info:    No file T2Apcr.fd. on input line 29.
@@ -1442,13 +1486,84 @@ LaTeX Font Info:    No file T2Apcr.fd. on input line 29.
 LaTeX Font Warning: Font shape `T2A/pcr/m/n' undefined
 (Font)              using `T2A/cmr/m/n' instead on input line 29.
 
-) (./experiment.tex) (./conclusion.tex
+) (./experiment.tex
 
 Package fancyhdr Warning: \footskip is too small (11.38109pt): 
 (fancyhdr)                Make it at least 17.0pt, for example:
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
-[26]
+[27]
+
+Package fancyhdr Warning: \footskip is too small (11.38109pt): 
+(fancyhdr)                Make it at least 17.0pt, for example:
+(fancyhdr)                \setlength{\footskip}{17.0pt}.
+
+[28]
+<flip_y_plots_last.png, id=450, 939.51pt x 722.7pt>
+File: flip_y_plots_last.png Graphic file (type png)
+<use flip_y_plots_last.png>
+Package pdftex.def Info: flip_y_plots_last.png  used on input line 56.
+(pdftex.def)             Requested size: 432.76334pt x 332.88713pt.
+
+
+Package fancyhdr Warning: \footskip is too small (11.38109pt): 
+(fancyhdr)                Make it at least 17.0pt, for example:
+(fancyhdr)                \setlength{\footskip}{17.0pt}.
+
+[29]
+
+Package fancyhdr Warning: \footskip is too small (11.38109pt): 
+(fancyhdr)                Make it at least 17.0pt, for example:
+(fancyhdr)                \setlength{\footskip}{17.0pt}.
+
+[30 <./flip_y_plots_last.png>]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 65.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\epsilon' on input line 65.
+
+<epsilon_hist_last.png, id=465, 1204.5pt x 803.0pt>
+File: epsilon_hist_last.png Graphic file (type png)
+<use epsilon_hist_last.png>
+Package pdftex.def Info: epsilon_hist_last.png  used on input line 81.
+(pdftex.def)             Requested size: 360.63857pt x 240.424pt.
+<eps_hist_no_hp.png, id=466, 1204.5pt x 803.0pt>
+File: eps_hist_no_hp.png Graphic file (type png)
+<use eps_hist_no_hp.png>
+Package pdftex.def Info: eps_hist_no_hp.png  used on input line 90.
+(pdftex.def)             Requested size: 230.80663pt x 153.87038pt.
+<eps_hist_with_hp.png, id=467, 1204.5pt x 803.0pt>
+File: eps_hist_with_hp.png Graphic file (type png)
+<use eps_hist_with_hp.png>
+Package pdftex.def Info: eps_hist_with_hp.png  used on input line 97.
+(pdftex.def)             Requested size: 230.80663pt x 153.87038pt.
+<eps_sigma_last.png, id=468, 1156.32pt x 505.89pt>
+File: eps_sigma_last.png Graphic file (type png)
+<use eps_sigma_last.png>
+Package pdftex.def Info: eps_sigma_last.png  used on input line 107.
+(pdftex.def)             Requested size: 432.76334pt x 189.33003pt.
+) (./conclusion.tex
+
+Package fancyhdr Warning: \footskip is too small (11.38109pt): 
+(fancyhdr)                Make it at least 17.0pt, for example:
+(fancyhdr)                \setlength{\footskip}{17.0pt}.
+
+[31]
+
+Package fancyhdr Warning: \footskip is too small (11.38109pt): 
+(fancyhdr)                Make it at least 17.0pt, for example:
+(fancyhdr)                \setlength{\footskip}{17.0pt}.
+
+[32 <./epsilon_hist_last.png> <./eps_hist_no_hp.png> <./eps_hist_with_hp.png>]
+
+Package fancyhdr Warning: \footskip is too small (11.38109pt): 
+(fancyhdr)                Make it at least 17.0pt, for example:
+(fancyhdr)                \setlength{\footskip}{17.0pt}.
+
+[33 <./eps_sigma_last.png>]
 Underfull \hbox (badness 2418) in paragraph at lines 15--16
 \T2A/ftm/m/n/14.4 в фор-ме пуч-ка вос-ста-нов-ле-ние эф-фек-тив-но-сти мо-жет б
 ыть за-труд-не-но.
@@ -1460,7 +1575,7 @@ Package fancyhdr Warning: \footskip is too small (11.38109pt):
 (fancyhdr)                Make it at least 17.0pt, for example:
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
-[27]
+[34]
 Underfull \hbox (badness 1845) in paragraph at lines 32--35
 []\T2A/ftm/m/n/14.4 P.J. Huber. Robust Estimation of a Location Parameter //  A
 nnals of
@@ -1478,7 +1593,7 @@ Package fancyhdr Warning: \footskip is too small (11.38109pt):
 (fancyhdr)                Make it at least 17.0pt, for example:
 (fancyhdr)                \setlength{\footskip}{17.0pt}.
 
-[28] (./coursework.aux)
+[35] (./coursework.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-08-10>
@@ -1490,18 +1605,15 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 LaTeX Warning: There were undefined references.
 
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
 Package rerunfilecheck Info: File `coursework.out' has not changed.
-(rerunfilecheck)             Checksum: 14DB511753F137F64353B76F185DC8BC;8925.
+(rerunfilecheck)             Checksum: C63F7C927C43D7FDEE44749FA4AB0CE8;10841.
  ) 
 Here is how much of TeX's memory you used:
- 27031 strings out of 468554
- 496280 string characters out of 5450427
- 884962 words of memory out of 5000000
- 55472 multiletter control sequences out of 15000+600000
- 646527 words of font info for 80 fonts, out of 8000000 for 9000
+ 27218 strings out of 468554
+ 499891 string characters out of 5450427
+ 893504 words of memory out of 5000000
+ 55605 multiletter control sequences out of 15000+600000
+ 657120 words of font info for 107 fonts, out of 8000000 for 9000
  430 hyphenation exceptions out of 8191
  107i,12n,110p,1691b,902s stack positions out of 10000i,1000n,20000p,200000b,200000s
  </usr/share/texlive/texmf-dist/fonts/pk/ljfour/lh/lh-t2a/larm1200.600pk> </h
@@ -1514,13 +1626,14 @@ f-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/share/texlive/texmf-dist/
 fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/t
 ype1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
 blic/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
-fonts/cm/cmsy10.pfb></usr/share/texmf/fonts/type1/public/scalable-cyrfonts-tex/
-ftmb6w.pfb></usr/share/texmf/fonts/type1/public/scalable-cyrfonts-tex/ftmr6w.pf
-b></usr/share/texmf/fonts/type1/public/scalable-cyrfonts-tex/ftmri6w.pfb>
-Output written on coursework.pdf (28 pages, 369454 bytes).
+fonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm
+/cmsy10.pfb></usr/share/texmf/fonts/type1/public/scalable-cyrfonts-tex/ftmb6w.p
+fb></usr/share/texmf/fonts/type1/public/scalable-cyrfonts-tex/ftmr6w.pfb></usr/
+share/texmf/fonts/type1/public/scalable-cyrfonts-tex/ftmri6w.pfb>
+Output written on coursework.pdf (35 pages, 947177 bytes).
 PDF statistics:
- 520 PDF objects out of 1000 (max. 8388607)
- 418 compressed objects within 5 object streams
- 121 named destinations out of 1000 (max. 500000)
- 314 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 632 PDF objects out of 1000 (max. 8388607)
+ 498 compressed objects within 5 object streams
+ 145 named destinations out of 1000 (max. 500000)
+ 417 words of extra memory for PDF output out of 10000 (max. 10000000)
 

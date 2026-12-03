@@ -59,3 +59,46 @@
 \end{itemize}
 
 Значения гиперпараметров выбирались исходя из физических и геометрических соображений, а затем уточнялись эмпирически. Так, коэффициент регуляризации \(\lambda = 0.01\) соответствует области, в которой решение визуально сохраняет правильную структуру, не будучи переглаженным. Ширина фильтра \(\sigma_{\text{filt}} = 2.0\) выбрана так, чтобы размер фильтра примерно соответствовал размеру одного из шести реальных секторов детектора. Радиус маски \(r_{\max} = 13\), число блоков \(K = 4\) и число итераций 15 выбирались оценочно и утверждались по результатам серии прогонов: \(K=4\) даёт компромисс между вычислительной стоимостью и стабильностью оценки \(\sigma_{\text{stat}}\), а \(n_{\text{iter}}=15\) --- из условия стабилизации решения (дальнейшие итерации не меняют \(\epsilon\) в пределах ошибок).
+
+\subsection{Визуализация результатов}
+На рис.~\ref{fig:eps_final} и~\ref{fig:V_3d} показаны итоговые карты, получаемые после работы алгоритма на реальных данных.
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.7\textwidth]{eps_final_last.png}
+  \caption{Итоговая карта эффективности \(\epsilon\), полученная после применения Тихоновской регуляризации, робастных весов и фильтрации крупномасштабных структур.}
+  \label{fig:eps_final}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.7\textwidth]{V_dxdy_3d_last.png}
+  \caption{Восстановленный профиль пучка \(V(dx, dy)\) в трёхмерном виде.}
+  \label{fig:V_3d}
+\end{figure}
+
+На рис.~\ref{fig:eps_scaling} показано, как выбор диапазона цветовой шкалы влияет на визуализацию карты \(\epsilon\).
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[b]{0.32\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{eps_scale_full.png}
+    \caption{Полный диапазон (0.0--1.4).}
+    \label{fig:eps_scale_full}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.32\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{eps_scale_zoom1.png}
+    \caption{Узкий диапазон (0.6--1.4).}
+    \label{fig:eps_scale_zoom1}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.32\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{eps_scale_zoom2.png}
+    \caption{Ещё более узкий (0.8--1.2).}
+    \label{fig:eps_scale_zoom2}
+  \end{subfigure}
+  \caption{Визуализация одной и той же карты эффективности при разных диапазонах цветовой шкалы. Оптимальным для анализа является диапазон 0.6--1.4, где видны как локальные дефекты, так и общая структура.}
+  \label{fig:eps_scaling}
+\end{figure}

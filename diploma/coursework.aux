@@ -20,68 +20,107 @@
 \@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.1}Итерационный алгоритм на основе слепой деконволюции}{8}{subsubsection.2.2.1}\protected@file@percent }
 \newlabel{eq:f0}{{2}{8}{Итерационный алгоритм на основе слепой деконволюции}{equation.2}{}}
 \newlabel{eq:epsilon1}{{3}{8}{Итерационный алгоритм на основе слепой деконволюции}{equation.3}{}}
-\newlabel{eq:sepsilon}{{4}{9}{Итерационный алгоритм на основе слепой деконволюции}{equation.4}{}}
+\newlabel{eq:sepsilon}{{4}{8}{Итерационный алгоритм на основе слепой деконволюции}{equation.4}{}}
 \@writefile{toc}{\contentsline {subsubsection}{\numberline {2.2.2}Сингулярное разложение}{9}{subsubsection.2.2.2}\protected@file@percent }
 \newlabel{eq:singular}{{5}{9}{Сингулярное разложение}{equation.5}{}}
 \newlabel{eq:back}{{6}{9}{Сингулярное разложение}{equation.6}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.3}Сравнение методов и обоснование выбора}{9}{subsection.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3}Проверка с помощью симуляции}{9}{section.3}\protected@file@percent }
+\newlabel{sec:simulation}{{3}{9}{Проверка с помощью симуляции}{section.3}{}}
 \@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Сравнение восстановленной эффективности: реальная, итерационный метод, сингулярное разложение.}}{10}{figure.caption.3}\protected@file@percent }
 \providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
 \newlabel{fig:simulation}{{1}{10}{Сравнение восстановленной эффективности: реальная, итерационный метод, сингулярное разложение}{figure.caption.3}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {3}Проверка с помощью симуляции}{10}{section.3}\protected@file@percent }
-\newlabel{sec:simulation}{{3}{10}{Проверка с помощью симуляции}{section.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Одномерная симуляция}{10}{subsection.3.1}\protected@file@percent }
+\newlabel{sec:simulation_1d}{{3.1}{10}{Одномерная симуляция}{subsection.3.1}{}}
 \@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Параметры одномерной и двумерной симуляций.}}{11}{table.caption.4}\protected@file@percent }
 \newlabel{tab:sim_params}{{1}{11}{Параметры одномерной и двумерной симуляций}{table.caption.4}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Одномерная симуляция}{11}{subsection.3.1}\protected@file@percent }
-\newlabel{sec:simulation_1d}{{3.1}{11}{Одномерная симуляция}{subsection.3.1}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Проверка качества алгоритма}{11}{subsection.3.2}\protected@file@percent }
 \@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Сравнение вычисленной и смоделированной эффективности (одномерный случай).}}{12}{figure.caption.5}\protected@file@percent }
 \newlabel{fig:difference}{{2}{12}{Сравнение вычисленной и смоделированной эффективности (одномерный случай)}{figure.caption.5}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Двумерный случай}{12}{subsection.3.3}\protected@file@percent }
 \newlabel{sec:simulation_2d}{{3.3}{12}{Двумерный случай}{subsection.3.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Результат работы итогового алгоритма на двумерной симуляции со случайным равномерным распределением эффективности. Слева --- заложенная в моделирование карта, справа --- восстановленная алгоритмом.}}{13}{figure.caption.6}\protected@file@percent }
+\newlabel{fig:sim_2d_epsilon}{{3}{13}{Результат работы итогового алгоритма на двумерной симуляции со случайным равномерным распределением эффективности. Слева --- заложенная в моделирование карта, справа --- восстановленная алгоритмом}{figure.caption.6}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {4}Проверка на экспериментальных данных}{13}{section.4}\protected@file@percent }
 \newlabel{sec:exp_check}{{4}{13}{Проверка на экспериментальных данных}{section.4}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Проблемы базового алгоритма}{13}{subsection.4.1}\protected@file@percent }
+\newlabel{fig:eps_artifacts}{{4a}{14}{Карта эффективности с ярко выраженным локальным занижением в центральной области, возникающим из-за неоднозначности разделения \(\epsilon \) и \(V\)}{figure.caption.7}{}}
+\newlabel{sub@fig:eps_artifacts}{{a}{14}{Карта эффективности с ярко выраженным локальным занижением в центральной области, возникающим из-за неоднозначности разделения \(\epsilon \) и \(V\)}{figure.caption.7}{}}
+\newlabel{fig:eps_artifacts_pikes}{{4b}{14}{Точечные пики заниженной эффективности}{figure.caption.7}{}}
+\newlabel{sub@fig:eps_artifacts_pikes}{{b}{14}{Точечные пики заниженной эффективности}{figure.caption.7}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Карты восстановленной эффективности, полученные базовым алгоритмом без регуляризации. Видны артефактные структуры: крестообразные полосы (слева) и точечные пики (справа).}}{14}{figure.caption.7}\protected@file@percent }
+\newlabel{fig:eps_artifacts_both}{{4}{14}{Карты восстановленной эффективности, полученные базовым алгоритмом без регуляризации. Видны артефактные структуры: крестообразные полосы (слева) и точечные пики (справа)}{figure.caption.7}{}}
 \citation{golub_tikhonov}
-\newlabel{fig:eps_artifacts}{{3a}{14}{Крестообразные полосы заниженной эффективности}{figure.caption.6}{}}
-\newlabel{sub@fig:eps_artifacts}{{a}{14}{Крестообразные полосы заниженной эффективности}{figure.caption.6}{}}
-\newlabel{fig:eps_artifacts_pikes}{{3b}{14}{Точечные пики заниженной эффективности}{figure.caption.6}{}}
-\newlabel{sub@fig:eps_artifacts_pikes}{{b}{14}{Точечные пики заниженной эффективности}{figure.caption.6}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Карты восстановленной эффективности, полученные базовым алгоритмом без регуляризации. Видны артефактные структуры: крестообразные полосы (слева) и точечные пики (справа).}}{14}{figure.caption.6}\protected@file@percent }
-\newlabel{fig:eps_artifacts_both}{{3}{14}{Карты восстановленной эффективности, полученные базовым алгоритмом без регуляризации. Видны артефактные структуры: крестообразные полосы (слева) и точечные пики (справа)}{figure.caption.6}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Переход к Тихоновской регуляризации}{14}{subsection.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Переход к Тихоновской регуляризации}{15}{subsection.4.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {5}Теоретический аппарат получения чистых значений \(\epsilon \)}{15}{section.5}\protected@file@percent }
 \newlabel{sec:theory_eps}{{5}{15}{Теоретический аппарат получения чистых значений \(\epsilon \)}{section.5}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Неоднозначность разделения \(\epsilon \cdot V\)}{15}{subsection.5.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Аналитические решения для \(\epsilon \), \(A_t\) и \(b\)}{15}{subsection.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Аналитические решения для \(\epsilon \), \(A_t\) и \(b\)}{16}{subsection.5.2}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Параметризация профиля пучка \(V\)}{16}{subsection.5.3}\protected@file@percent }
 \citation{huber}
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Робастные веса и насыщение}{17}{subsection.5.4}\protected@file@percent }
 \citation{huber}
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.5}Подавление крупномасштабных структур}{18}{subsection.5.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Робастные веса и насыщение}{18}{subsection.5.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5}Подавление крупномасштабных структур}{19}{subsection.5.5}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {5.6}Обработка <<мёртвых>> пикселей}{19}{subsection.5.6}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {6}Итоговый алгоритм и программная реализация}{20}{section.6}\protected@file@percent }
 \newlabel{sec:algorithm}{{6}{20}{Итоговый алгоритм и программная реализация}{section.6}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {6.1}Структура алгоритма}{20}{subsection.6.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.2}Режимы работы и настройки по умолчанию}{21}{subsection.6.2}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Блок-схема итогового алгоритма восстановления карты эффективности.}}{22}{figure.caption.7}\protected@file@percent }
-\newlabel{fig:algorithm_flow}{{4}{22}{Блок-схема итогового алгоритма восстановления карты эффективности}{figure.caption.7}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {7}Алгоритм сбора данных и программная реализация}{23}{section.7}\protected@file@percent }
-\newlabel{sec:data_collection}{{7}{23}{Алгоритм сбора данных и программная реализация}{section.7}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {7.1}Программная реализация}{23}{subsection.7.1}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Интерфейс программы управления сканированием: сверху --- схема сканирования, снизу --- тепловая карта текущих данных.}}{24}{figure.caption.8}\protected@file@percent }
-\newlabel{fig:app}{{5}{24}{Интерфейс программы управления сканированием: сверху --- схема сканирования, снизу --- тепловая карта текущих данных}{figure.caption.8}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Блок-схема итогового алгоритма восстановления карты эффективности.}}{22}{figure.caption.8}\protected@file@percent }
+\newlabel{fig:algorithm_flow}{{5}{22}{Блок-схема итогового алгоритма восстановления карты эффективности}{figure.caption.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.2}Режимы работы и настройки по умолчанию}{23}{subsection.6.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.3}Визуализация результатов}{24}{subsection.6.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Итоговая карта эффективности \(\epsilon \), полученная после применения Тихоновской регуляризации, робастных весов и фильтрации крупномасштабных структур.}}{24}{figure.caption.9}\protected@file@percent }
+\newlabel{fig:eps_final}{{6}{24}{Итоговая карта эффективности \(\epsilon \), полученная после применения Тихоновской регуляризации, робастных весов и фильтрации крупномасштабных структур}{figure.caption.9}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Восстановленный профиль пучка \(V(dx, dy)\) в трёхмерном виде.}}{24}{figure.caption.10}\protected@file@percent }
+\newlabel{fig:V_3d}{{7}{24}{Восстановленный профиль пучка \(V(dx, dy)\) в трёхмерном виде}{figure.caption.10}{}}
+\newlabel{fig:eps_scale_full}{{8a}{25}{Полный диапазон (0.0--1.4)}{figure.caption.11}{}}
+\newlabel{sub@fig:eps_scale_full}{{a}{25}{Полный диапазон (0.0--1.4)}{figure.caption.11}{}}
+\newlabel{fig:eps_scale_zoom1}{{8b}{25}{Узкий диапазон (0.6--1.4)}{figure.caption.11}{}}
+\newlabel{sub@fig:eps_scale_zoom1}{{b}{25}{Узкий диапазон (0.6--1.4)}{figure.caption.11}{}}
+\newlabel{fig:eps_scale_zoom2}{{8c}{25}{Ещё более узкий (0.8--1.2)}{figure.caption.11}{}}
+\newlabel{sub@fig:eps_scale_zoom2}{{c}{25}{Ещё более узкий (0.8--1.2)}{figure.caption.11}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Визуализация одной и той же карты эффективности при разных диапазонах цветовой шкалы. Оптимальным для анализа является диапазон 0.6--1.4, где видны как локальные дефекты, так и общая структура.}}{25}{figure.caption.11}\protected@file@percent }
+\newlabel{fig:eps_scaling}{{8}{25}{Визуализация одной и той же карты эффективности при разных диапазонах цветовой шкалы. Оптимальным для анализа является диапазон 0.6--1.4, где видны как локальные дефекты, так и общая структура}{figure.caption.11}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}Алгоритм сбора данных и программная реализация}{25}{section.7}\protected@file@percent }
+\newlabel{sec:data_collection}{{7}{25}{Алгоритм сбора данных и программная реализация}{section.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.1}Программная реализация}{25}{subsection.7.1}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {7.2}Настройка параметров и логика сканирования}{25}{subsection.7.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {7.3}Формат данных}{26}{subsection.7.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {8}Экспериментальные результаты}{26}{section.8}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {9}Заключение}{26}{section.9}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Интерфейс программы управления сканированием: сверху --- схема сканирования, снизу --- тепловая карта текущих данных.}}{26}{figure.caption.12}\protected@file@percent }
+\newlabel{fig:app}{{9}{26}{Интерфейс программы управления сканированием: сверху --- схема сканирования, снизу --- тепловая карта текущих данных}{figure.caption.12}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.3}Формат данных}{27}{subsection.7.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {8}Экспериментальные результаты}{28}{section.8}\protected@file@percent }
+\newlabel{sec:experiment}{{8}{28}{Экспериментальные результаты}{section.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.1}Определение правильного отражения координат}{28}{subsection.8.1}\protected@file@percent }
+\newlabel{sec:experiment_flip}{{8.1}{28}{Определение правильного отражения координат}{subsection.8.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.2}Эффект от поправки на эффективность}{28}{subsection.8.2}\protected@file@percent }
+\newlabel{sec:experiment_epsilon}{{8.2}{28}{Эффект от поправки на эффективность}{subsection.8.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Результаты подгонки для разных отражений координат. Средние значения по 54 группам. \(\Delta \chi ^2/\text  {ndf}\) и \(\Delta Q\) показаны относительно варианта <<без поправок>>.}}{29}{table.caption.13}\protected@file@percent }
+\newlabel{tab:fit_summary}{{2}{29}{Результаты подгонки для разных отражений координат. Средние значения по 54 группам. \(\Delta \chi ^2/\text {ndf}\) и \(\Delta Q\) показаны относительно варианта <<без поправок>>}{table.caption.13}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.3}Эффект от вычитания фона}{29}{subsection.8.3}\protected@file@percent }
+\newlabel{sec:experiment_bg}{{8.3}{29}{Эффект от вычитания фона}{subsection.8.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces Поведение \(\chi ^2/\text  {ndf}\), \(P\) и \(Q\) от времени для отражения \texttt  {flip=y}. Четыре варианта поправки: без поправок (синий), с \(\epsilon \) (оранжевый), с фоном (зелёный) и с \(\epsilon \)+bg (красный). Видно систематическое улучшение (уменьшение) \(\chi ^2/\text  {ndf}\) при применении поправки на эффективность.}}{30}{figure.caption.14}\protected@file@percent }
+\newlabel{fig:fit_plots_y}{{10}{30}{Поведение \(\chi ^2/\text {ndf}\), \(P\) и \(Q\) от времени для отражения \texttt {flip=y}. Четыре варианта поправки: без поправок (синий), с \(\epsilon \) (оранжевый), с фоном (зелёный) и с \(\epsilon \)+bg (красный). Видно систематическое улучшение (уменьшение) \(\chi ^2/\text {ndf}\) при применении поправки на эффективность}{figure.caption.14}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.4}Анализ остатков и механизм влияния \(\epsilon \)}{31}{subsection.8.4}\protected@file@percent }
+\newlabel{sec:experiment_residuals}{{8.4}{31}{Анализ остатков и механизм влияния \(\epsilon \)}{subsection.8.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.5}Визуализация итоговых распределений}{31}{subsection.8.5}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces Гистограмма распределения восстановленной эффективности \(\epsilon \) на реальных данных после всех этапов обработки. Большинство падов имеют эффективность, близкую к 1, однако присутствует хвост до 0.8 и 1.35.}}{32}{figure.caption.15}\protected@file@percent }
+\newlabel{fig:eps_hist_final}{{11}{32}{Гистограмма распределения восстановленной эффективности \(\epsilon \) на реальных данных после всех этапов обработки. Большинство падов имеют эффективность, близкую к 1, однако присутствует хвост до 0.8 и 1.35}{figure.caption.15}{}}
+\newlabel{fig:eps_hist_no_hp}{{12a}{32}{Без фильтра верхних частот}{figure.caption.16}{}}
+\newlabel{sub@fig:eps_hist_no_hp}{{a}{32}{Без фильтра верхних частот}{figure.caption.16}{}}
+\newlabel{fig:eps_hist_with_hp}{{12b}{32}{С фильтром верхних частот}{figure.caption.16}{}}
+\newlabel{sub@fig:eps_hist_with_hp}{{b}{32}{С фильтром верхних частот}{figure.caption.16}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces Сравнение распределения эффективности \(\epsilon \) без применения фильтра верхних частот (слева) и с его применением (справа). Фильтрация убирает крупномасштабные артефакты, что приводит к более компактному распределению.}}{32}{figure.caption.16}\protected@file@percent }
+\newlabel{fig:eps_hist_compare}{{12}{32}{Сравнение распределения эффективности \(\epsilon \) без применения фильтра верхних частот (слева) и с его применением (справа). Фильтрация убирает крупномасштабные артефакты, что приводит к более компактному распределению}{figure.caption.16}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {13}{\ignorespaces Итоговая карта эффективности \(\epsilon \) (слева) и распределение \(\epsilon \pm \sigma _{\text  {stat}}\) (справа), полученное на реальных данных. Серым крестом отмечены мёртвые каналы.}}{33}{figure.caption.17}\protected@file@percent }
+\newlabel{fig:eps_sigma_final}{{13}{33}{Итоговая карта эффективности \(\epsilon \) (слева) и распределение \(\epsilon \pm \sigma _{\text {stat}}\) (справа), полученное на реальных данных. Серым крестом отмечены мёртвые каналы}{figure.caption.17}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9}Заключение}{33}{section.9}\protected@file@percent }
 \bibcite{lsrp_2017}{1}
 \bibcite{lsrp_2020}{2}
-\@writefile{toc}{\contentsline {section}{\numberline {10}{\cyrillictext  \CYRS \cyrp \cyri \cyrs \cyro \cyrk \ \cyrl \cyri \cyrt \cyre \cyrr \cyra \cyrt \cyru \cyrr \cyrery }}{27}{section.10}\protected@file@percent }
 \bibcite{richardson}{3}
 \bibcite{lucy}{4}
 \bibcite{golub_tikhonov}{5}
 \bibcite{huber}{6}
 \bibcite{gem_review}{7}
 \bibcite{gem_psf}{8}
-\gdef \@abspage@last{28}
+\@writefile{toc}{\contentsline {section}{\numberline {10}{\cyrillictext  \CYRS \cyrp \cyri \cyrs \cyro \cyrk \ \cyrl \cyri \cyrt \cyre \cyrr \cyra \cyrt \cyru \cyrr \cyrery }}{35}{section.10}\protected@file@percent }
+\gdef \@abspage@last{35}
