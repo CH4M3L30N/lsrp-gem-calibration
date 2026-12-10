@@ -919,7 +919,7 @@ def main():
     ap.add_argument("--pads-y", type=int, default=20)
     ap.add_argument("--pad-mm", type=float, nargs=2, default=None)
     ap.add_argument("--n-iter", type=int, default=15)
-    ap.add_argument("--lam-eps", type=float, default=0.01)
+    ap.add_argument("--lam-eps", type=float, default=0.0)
     ap.add_argument("--r-max", type=float, default=13.0)
     ap.add_argument("--min-valid", type=int, default=200)
     ap.add_argument("--r-sigma-max", type=float, default=14.0)

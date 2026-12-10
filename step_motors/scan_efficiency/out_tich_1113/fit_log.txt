@@ -1,0 +1,96 @@
+eps-mode = strict, detrend-order = high_pass
+high-pass-sigma = 2.0, r-max = 15.0, lam-eps = 0.01, n-iter = 15, param_V = False, zero-weight-mode = one, center-offset-mode = smooth-argmax
+Read 693 frames (skipped 0)
+c_x: mean=15.95 std=9.52 min=0 max=32
+c_y: mean=9.97 std=6.06 min=0 max=20
+
+=== smooth-argmax: полных кадров 448 / 693 (inside=448) ===
+smooth-argmax: dx mean=-0.170 std=0.376 min=-1.00 max=+0.00
+smooth-argmax: dy mean=-0.612 std=0.591 min=-2.00 max=+0.00
+smooth-argmax: центры обновлены (c_x[t] += dx[t])
+
+=== center diagnostics: argmax(data) - (c_x, c_y) ===
+полных кадров: 429 / 693
+dx: mean=-0.054  std=0.787  min=-3  max=+3
+dy: mean=-0.124  std=0.694  min=-3  max=+3
+
+=== zero diagnostics ===
+пикселей с нулём во ВСЕХ кадрах: 18
+пикселей с нулём в НЕКОТОРЫХ кадрах: 135
+
+center-offset mode=smooth-argmax: применяю dx=+0.000, dy=+0.000
+mask: n_valid center = 568, valid pixels = 640 / 640
+dead: из данных (нуль во всех 693 кадрах) = 18; итоговая стартовая маска = 18
+
+=== fit M12 (param_V=False, sum2v=True, refit_V=True, warmup_V=2, lambda_theta=1.0, detrend=high_pass, gamma_min=0.1, robust=True, fit_bg=True, zero_weight_mode=one) ===
+fit points: M = 253394 / 443520 (57.1%)
+V_emp 2D (init): shape=(31, 29), bins with data: 727 / 899
+V center offset: dx=0.00, dy=0.00
+V_tab: max=1.000, mean=0.231
+dead: стартовая маска = 18 пикселей
+  it  0: loss=7.2712e+05 d_loss=0.00e+00 dead=18 b_mean=1.421e+00 b_min=-2.442e+01 time=0.04s
+  it  1: loss=7.2373e+05 d_loss=4.66e-03 dead=18 b_mean=1.501e+00 b_min=-3.137e+01 time=0.08s
+  it  2: loss=7.2274e+05 d_loss=1.36e-03 dead=18 b_mean=1.562e+00 b_min=-3.394e+01 time=0.11s
+  it  3: loss=7.2265e+05 d_loss=1.25e-04 dead=18 b_mean=1.594e+00 b_min=-3.495e+01 time=0.14s
+  it  4: loss=7.2264e+05 d_loss=1.67e-05 dead=18 b_mean=1.610e+00 b_min=-3.536e+01 time=0.18s
+  it  5: loss=7.2269e+05 d_loss=6.29e-05 dead=18 b_mean=1.617e+00 b_min=-3.553e+01 time=0.21s
+  it  6: loss=7.2274e+05 d_loss=7.26e-05 dead=18 b_mean=1.621e+00 b_min=-3.561e+01 time=0.24s
+  it  7: loss=7.2275e+05 d_loss=1.40e-05 dead=18 b_mean=1.622e+00 b_min=-3.564e+01 time=0.28s
+  it  8: loss=7.2276e+05 d_loss=1.26e-05 dead=18 b_mean=1.623e+00 b_min=-3.565e+01 time=0.31s
+  it  9: loss=7.2276e+05 d_loss=8.30e-06 dead=18 b_mean=1.624e+00 b_min=-3.566e+01 time=0.35s
+  it 10: loss=7.2276e+05 d_loss=1.19e-05 dead=18 b_mean=1.624e+00 b_min=-3.566e+01 time=0.38s
+  it 11: loss=7.2276e+05 d_loss=7.05e-06 dead=18 b_mean=1.624e+00 b_min=-3.566e+01 time=0.41s
+  it 12: loss=7.2276e+05 d_loss=3.77e-06 dead=18 b_mean=1.624e+00 b_min=-3.566e+01 time=0.45s
+  it 13: loss=7.2276e+05 d_loss=2.12e-06 dead=18 b_mean=1.624e+00 b_min=-3.566e+01 time=0.48s
+  it 14: loss=7.2276e+05 d_loss=1.27e-06 dead=18 b_mean=1.624e+00 b_min=-3.566e+01 time=0.52s
+fit time: 0.52s
+
+=== V(r) model vs V_emp(r) ===
+       r        V_emp  V_model*scale      ratio
+    0.25   7.4073e+02     7.3057e+02      0.986
+    1.25   6.8121e+02     6.7534e+02      0.991
+    2.25   5.8568e+02     5.8406e+02      0.997
+    3.25   4.7123e+02     4.7490e+02      1.008
+    4.25   3.5312e+02     3.5725e+02      1.012
+    5.25   2.7482e+02     2.8070e+02      1.021
+    6.25   2.0734e+02     2.1240e+02      1.024
+    7.25   1.6661e+02     1.7147e+02      1.029
+    8.25   1.3367e+02     1.3831e+02      1.035
+    9.25   1.0505e+02     1.0911e+02      1.039
+   10.25   8.7442e+01     9.1355e+01      1.045
+   11.25   7.2844e+01     7.5724e+01      1.040
+   12.25   6.2199e+01     6.4959e+01      1.044
+   13.25   5.3411e+01     5.5458e+01      1.038
+   14.25   4.6256e+01     4.8837e+01      1.056
+
+=== диагностика остатков ===
+rms = 3.4547e+01, max|r| = 5.2190e+02, sigma_MAD = 1.5259e+01
+frac(|r|>3*rms) = 2.429%, frac(|r|>5*rms) = 0.434%
+frac(|r|>3*sigma_MAD) = 11.187%, frac(|r|>5*sigma_MAD) = 4.856%
+chi2_w/M = 2.8523e+00
+chi2: total = 7.2276e+05, outliers(|r|>5*rms) = 1.7332e+04 (2.4% от chi2)
+Wf/Wf_base: median = 1.000, min = 0.000e+00
+b: mean = 1.6239e+00, max = 3.9438e+01, min = -3.5663e+01, median = 6.2476e-01
+
+=== топ-10 пикселей по mean|resid| ===
+   x    y      mean|r|       mean_r      n        eps          b dead
+   1    2   8.1845e+01   7.4054e+01    258  8.008e-01  3.533e+01    0
+   2   17   6.7095e+01   6.0614e+01    258  9.442e-01  2.538e+01    0
+   4    7   6.2944e+01   5.1076e+01    378  1.295e+00  2.440e+01    0
+   1    0   6.1564e+01   5.1593e+01    222  1.018e+00  1.956e+01    0
+  26   11   5.5612e+01   3.5324e+01    408  1.182e+00  5.305e+00    0
+   5   11   5.3523e+01   3.9595e+01    402  1.057e+00  1.398e+01    0
+  26    8   5.1290e+01   3.1642e+01    408  9.622e-01  3.430e+01    0
+   4    0   4.8779e+01   3.0863e+01    268  1.101e+00  9.454e+00    0
+   4   19   4.8582e+01   3.2398e+01    258  1.140e+00  1.684e+01    0
+  27   18   4.5290e+01   3.5969e+01    286  9.001e-01  3.944e+01    0
+
+=== sigma_stat (kfold K=4) ===
+kfold(4): median sigma_stat = 1.123e-02 (нефинитных: 0)
+sigma_stat = nan для r > 14.0: 134 пикселей
+
+(real_eps не задан или не найден)
+
+=== beam sigma (по P_avg, с вычетом пьедестала) ===
+x: sigma=7.0658px  mean=16.141  bg=8.643e+01
+y: sigma=3.7638px  mean=7.218  bg=8.965e+01
